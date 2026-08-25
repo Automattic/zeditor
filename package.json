@@ -65,7 +65,7 @@
     "frozen-range": "1.0.0",
     "get-document": "1.0.0",
     "has-translate3d": "0.0.3",
-    "hashmap": "2.0.1",
+    "hashmap": "^3.0.1",
     "header-command": "1.0.2",
     "html-pipe": "0.0.6",
     "iframify": "0.1.2",
